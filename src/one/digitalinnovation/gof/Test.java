@@ -9,6 +9,7 @@ import one.digitalinnovation.gof.strategy.ComportamentoAgressivo;
 import one.digitalinnovation.gof.strategy.ComportamentoDefensivo;
 import one.digitalinnovation.gof.strategy.ComportamentoNormal;
 import one.digitalinnovation.gof.strategy.Robo;
+import one.digitalinnovation.gof.strategy.ComportamentoFurtivo;
 
 public class Test {
 
@@ -46,6 +47,9 @@ public class Test {
 		robo.setComportamento(agressivo);
 		robo.mover();
 		robo.mover();
+		robo.mover();
+		Comportamento furtivo = new ComportamentoFurtivo();
+		robo.setComportamento(furtivo);
 		robo.mover();
 		
 		// Facade
